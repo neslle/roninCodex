@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ronin_red">#D1432D</color>
+    <color name="ronin_black">#141414</color>
+    <color name="ronin_white">#F2F2F2</color>
+    <color name="overlay_bg">#CC141414</color>
+</resources>
